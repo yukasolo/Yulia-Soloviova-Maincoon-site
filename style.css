@@ -1,0 +1,38 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+#main-header {
+    background-color: lightgray;
+    padding: 20px;
+}
+
+.main-title {
+    color: brown;
+}
+
+.main-nav {
+    background-color: gray;
+    padding: 10px;
+}
+
+.nav-link {
+    color: white;
+}
+
+#about-section {
+    padding: 30px;
+}
+
+.section-title {
+    color: darkred;
+}
+
+}
+
+.cat-photo {
+    width: 300px;
+    display: block;
+}
